@@ -6,7 +6,7 @@ import Reveal from "./shared/Reveal.jsx";
 const SHEET_ENDPOINT = "https://script.google.com/macros/s/AKfycbwFUX1I2sPAsRqFJfwRfASw-BpRuJHnFFHFGBalrwm3GDX7At9zmCXfWIqvCxn-NPAJwg/exec";
 
 // Flip this to true to re-open the RSVP form.
-const RSVP_OPEN = false;
+const RSVP_OPEN = true;
 
 export default function RSVP() {
   const [name, setName] = useState("");
